@@ -439,3 +439,7 @@ SRG093XW EVK 提供显示、摄像头、音频、网络及无线通信等功能�
 # FAQ
 
 参考文档：[FAQ](./FAQ.md)
+
+# DISCLAIMER
+
+免责声明：[DISCLAIMER](./DISCLAIMER.md)
