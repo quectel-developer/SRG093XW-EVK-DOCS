@@ -59,7 +59,7 @@ SRG093XW EVK 是基于 NXP i.MX93 应用处理器设计的评估开发平台，�
 
 套件预览图：
 
-![KIT套件及配件](./media/KIT套件及配件.jpg)
+<img src="./media/KIT套件及配件.png" alt="KIT套件及配件" width="547" />
 
 ### 系统框图
 
